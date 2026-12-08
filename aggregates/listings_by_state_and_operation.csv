@@ -1,0 +1,63 @@
+state_code,state,operation_type,listings
+01,Aguascalientes,Venta,78
+01,Aguascalientes,Renta,13
+02,Baja California,Venta,384
+02,Baja California,Renta,37
+03,Baja California Sur,Venta,67
+03,Baja California Sur,Renta,1
+04,Campeche,Venta,3
+05,Coahuila,Venta,8
+05,Coahuila,Renta,5
+06,Colima,Venta,116
+06,Colima,Renta,21
+07,Chiapas,Venta,39
+07,Chiapas,Renta,1
+08,Chihuahua,Venta,492
+08,Chihuahua,Renta,162
+09,Ciudad de México,Venta,310
+09,Ciudad de México,Renta,50
+10,Durango,Renta,5
+10,Durango,Venta,5
+11,Guanajuato,Venta,57
+11,Guanajuato,Renta,9
+12,Guerrero,Venta,133
+12,Guerrero,Renta,15
+13,Hidalgo,Venta,28
+14,Jalisco,Venta,214
+14,Jalisco,Renta,17
+15,Estado de México,Venta,487
+15,Estado de México,Renta,104
+16,Michoacán,Venta,9
+16,Michoacán,Renta,1
+17,Morelos,Venta,192
+17,Morelos,Renta,19
+18,Nayarit,Venta,41
+18,Nayarit,Renta,4
+19,Nuevo León,Venta,264
+19,Nuevo León,Renta,139
+20,Oaxaca,Venta,68
+20,Oaxaca,Renta,4
+21,Puebla,Venta,62
+21,Puebla,Renta,11
+22,Querétaro,Venta,138
+22,Querétaro,Renta,24
+23,Quintana Roo,Venta,684
+23,Quintana Roo,Renta,37
+24,San Luis Potosí,Venta,132
+24,San Luis Potosí,Renta,8
+25,Sinaloa,Venta,148
+25,Sinaloa,Renta,35
+26,Sonora,Venta,31
+26,Sonora,Renta,20
+27,Tabasco,Venta,59
+27,Tabasco,Renta,17
+28,Tamaulipas,Venta,67
+28,Tamaulipas,Renta,28
+29,Tlaxcala,Venta,41
+29,Tlaxcala,Renta,2
+30,Veracruz,Venta,229
+30,Veracruz,Renta,77
+31,Yucatán,Venta,121
+31,Yucatán,Renta,5
+32,Zacatecas,Venta,18
+32,Zacatecas,Renta,1
