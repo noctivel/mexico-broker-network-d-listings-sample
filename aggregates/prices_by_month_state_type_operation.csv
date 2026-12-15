@@ -1,0 +1,96 @@
+month,month_basis,state_code,state,property_type,operation_type,currency,listings,priced_listings,price_p25,price_median,price_p75,area_priced_listings,price_per_m2_median
+2023-06,update date,15,Estado de México,Casa en condominio,Venta,MXN,10,10,2891197,3433190,5212500,10,22700
+2023-06,update date,15,Estado de México,Terreno,Venta,MXN,10,10,1450000,4219500,12887500,,
+2023-07,update date,15,Estado de México,Local comercial,Venta,MXN,12,12,457500,470000,682500,12,7931
+2023-12,update date,02,Baja California,Terreno,Venta,USD,12,12,24750,96750,96750,,
+2024-06,update date,25,Sinaloa,Casa,Venta,MXN,16,16,4173688,4300000,4928986,16,23087
+2024-07,update date,08,Chihuahua,Terreno,Venta,MXN,15,15,1350000,2000000,6000000,,
+2024-07,update date,17,Morelos,Casa,Venta,MXN,15,15,6725000,8000000,10270000,15,19669
+2024-07,update date,19,Nuevo León,Terreno,Venta,MXN,11,11,1777300,2886400,4000000,,
+2024-07,update date,25,Sinaloa,Terreno,Venta,MXN,13,13,11051150,30000000,131481000,,
+2024-08,update date,25,Sinaloa,Terreno,Venta,MXN,12,12,1490000,4030000,11000000,,
+2025-01,update date,02,Baja California,Terreno,Venta,USD,11,11,27700,40000,66500,,
+2025-01,update date,19,Nuevo León,Casa,Venta,MXN,15,15,4595000,13500000,17185000,14,28653
+2025-01,update date,19,Nuevo León,Departamento,Venta,MXN,11,11,4926148,8098921,13705200,11,71672
+2025-01,update date,19,Nuevo León,Terreno,Venta,MXN,19,19,4235000,8950000,14200000,,
+2025-01,update date,23,Quintana Roo,Departamento,Venta,MXN,26,26,3915025,4500000,7400094,26,44419
+2025-01,update date,23,Quintana Roo,Departamento,Venta,USD,22,22,317500,387500,525000,22,4711
+2025-02,update date,01,Aguascalientes,Terreno,Venta,MXN,12,12,331450,371225,1335000,,
+2025-02,update date,23,Quintana Roo,Departamento,Venta,MXN,15,15,3275000,4900000,5975000,15,50000
+2025-02,update date,23,Quintana Roo,Departamento,Venta,USD,17,17,177000,250000,423000,17,3256
+2025-03,update date,23,Quintana Roo,Departamento,Venta,MXN,17,17,3355000,5850000,10208715,17,84000
+2025-03,update date,23,Quintana Roo,Departamento,Venta,USD,20,20,237250,296950,409070,19,3500
+2025-03,update date,23,Quintana Roo,Terreno,Venta,MXN,20,20,1267500,2040781,3791250,,
+2025-04,update date,08,Chihuahua,Terreno,Venta,MXN,11,11,682500,1150000,6736000,,
+2025-04,update date,24,San Luis Potosí,Casa,Venta,MXN,24,24,1758000,2344500,4686250,24,16950
+2025-04,update date,26,Sonora,Terreno,Venta,MXN,13,13,1700000,3960000,10000000,,
+2025-05,update date,08,Chihuahua,Departamento,Venta,MXN,28,28,2889026,3738854,5258128,28,44984
+2025-05,update date,08,Chihuahua,Terreno,Venta,MXN,15,15,1425000,2600000,17889200,,
+2025-05,update date,15,Estado de México,Casa,Venta,MXN,11,11,2550000,4980000,5900000,11,17846
+2025-05,update date,23,Quintana Roo,Departamento,Venta,MXN,12,12,3478292,4496148,5872500,12,57116
+2025-06,update date,02,Baja California,Departamento,Venta,USD,10,10,269000,273500,289000,10,3057
+2025-06,update date,08,Chihuahua,Casa,Venta,MXN,15,15,1800000,2550000,5175000,15,19058
+2025-06,update date,08,Chihuahua,Terreno,Venta,MXN,16,16,787500,2270000,12679697,,
+2025-06,update date,23,Quintana Roo,Terreno,Venta,MXN,11,11,1200000,4695000,34500000,,
+2025-07,update date,08,Chihuahua,Bodega / Nave industrial,Renta,MXN,11,11,42500,55000,153625,11,105
+2025-07,update date,08,Chihuahua,Casa,Venta,MXN,23,23,3850000,5900000,12905000,23,22083
+2025-07,update date,08,Chihuahua,Departamento,Venta,MXN,14,14,3558575,4040818,6793793,14,57890
+2025-07,update date,08,Chihuahua,Terreno,Renta,MXN,11,11,22485,34356,109375,,
+2025-07,update date,08,Chihuahua,Terreno,Venta,MXN,30,30,1446183,7825183,14863575,,
+2025-07,update date,15,Estado de México,Casa,Venta,MXN,10,10,1340000,2600000,4472500,10,18381
+2025-07,update date,24,San Luis Potosí,Terreno,Venta,MXN,15,15,1500000,3700000,8743500,,
+2025-08,update date,03,Baja California Sur,Terreno,Venta,MXN,30,30,250000,251500,750000,,
+2025-08,update date,03,Baja California Sur,Terreno,Venta,USD,11,11,164000,180000,192000,,
+2025-08,update date,15,Estado de México,Casa,Venta,MXN,12,12,1348750,2850000,4550000,12,14755
+2025-08,update date,24,San Luis Potosí,Casa,Venta,MXN,10,10,1717500,2847500,4212500,10,14626
+2025-09,update date,08,Chihuahua,Terreno,Venta,MXN,11,11,4425000,5000000,11800000,,
+2025-09,update date,09,Ciudad de México,Casa,Venta,MXN,15,15,5885000,9950000,11399500,15,22400
+2025-09,update date,14,Jalisco,Terreno,Venta,MXN,10,10,575901,2864644,9586400,,
+2025-09,update date,15,Estado de México,Casa,Venta,MXN,26,26,1462500,2701400,4122500,26,16769
+2025-09,update date,15,Estado de México,Local comercial,Renta,MXN,16,16,14063,22800,38550,16,246
+2025-09,update date,15,Estado de México,Terreno,Venta,MXN,22,22,2768750,4036375,9780000,,
+2025-09,update date,22,Querétaro,Terreno,Venta,MXN,13,13,2500000,3871250,6000000,,
+2025-09,update date,23,Quintana Roo,Departamento,Venta,MXN,14,14,2050000,3090000,4300000,14,43028
+2025-09,update date,23,Quintana Roo,Departamento,Venta,USD,17,17,127400,161200,249600,17,2600
+2025-09,update date,31,Yucatán,Terreno,Venta,MXN,11,11,757463,4794125,15077050,,
+2025-10,update date,08,Chihuahua,Casa,Venta,MXN,13,13,1600000,4150000,14000000,13,20208
+2025-10,update date,08,Chihuahua,Terreno,Venta,MXN,14,14,1049250,2985000,5477006,,
+2025-10,update date,15,Estado de México,Casa,Venta,MXN,15,15,2775000,3655000,5075000,15,14553
+2025-10,update date,15,Estado de México,Terreno,Venta,MXN,10,10,3200000,6100000,11273750,,
+2025-10,update date,17,Morelos,Casa,Venta,MXN,10,10,4775000,6100000,7721250,10,23409
+2025-10,update date,19,Nuevo León,Departamento,Venta,MXN,21,21,7442663,9100000,12300000,21,87561
+2025-10,update date,19,Nuevo León,Oficina,Renta,MXN,16,16,66303,141150,279000,15,419
+2025-10,update date,19,Nuevo León,Terreno,Venta,MXN,15,15,5310000,9010000,51822915,,
+2025-10,update date,23,Quintana Roo,Departamento,Venta,MXN,15,15,3743300,8500000,18450000,15,60000
+2025-10,update date,23,Quintana Roo,Terreno,Venta,MXN,15,15,2362500,3176745,15000000,,
+2025-10,update date,31,Yucatán,Terreno,Venta,MXN,25,25,208800,221797,257931,,
+2025-11,update date,02,Baja California,Departamento,Venta,USD,10,10,204576,450740,499561,10,3231
+2025-11,update date,08,Chihuahua,Terreno,Venta,MXN,27,27,2687700,3714600,8750000,,
+2025-11,update date,09,Ciudad de México,Casa,Venta,MXN,13,13,7000000,8700000,12200000,13,27333
+2025-11,update date,09,Ciudad de México,Departamento,Venta,MXN,14,14,2637500,5625000,8985000,14,47593
+2025-11,update date,19,Nuevo León,Bodega / Nave industrial,Renta,MXN,13,13,192000,345000,510375,13,115
+2025-11,update date,19,Nuevo León,Terreno,Venta,MXN,12,12,11670298,15187855,19076583,,
+2025-11,update date,22,Querétaro,Terreno,Venta,MXN,11,11,832500,1890000,6850000,,
+2025-11,update date,23,Quintana Roo,Departamento,Venta,MXN,11,11,3349833,3680081,4260000,11,40563
+2025-11,update date,23,Quintana Roo,Terreno,Venta,MXN,11,11,1447500,3500000,13600000,,
+2025-11,update date,28,Tamaulipas,Casa,Venta,MXN,21,21,3162000,4200000,5600000,20,17483
+2025-11,update date,28,Tamaulipas,Terreno,Renta,MXN,11,11,43150,50000,72500,,
+2025-11,update date,28,Tamaulipas,Terreno,Venta,MXN,21,21,1750000,12000000,36000000,,
+2025-11,update date,31,Yucatán,Terreno,Venta,MXN,11,11,189580,384000,626000,,
+2025-12,update date,02,Baja California,Casa,Venta,MXN,20,20,2775000,3700000,5457500,20,32532
+2025-12,update date,02,Baja California,Departamento,Venta,MXN,13,13,3350200,3500000,6510660,13,55106
+2025-12,update date,08,Chihuahua,Casa,Venta,MXN,20,20,5587500,9000000,12000000,20,20907
+2025-12,update date,08,Chihuahua,Local comercial,Renta,MXN,26,26,20079,52430,111241,26,299
+2025-12,update date,08,Chihuahua,Terreno,Venta,MXN,27,27,2795000,6000000,11288500,,
+2025-12,update date,09,Ciudad de México,Casa,Venta,MXN,40,40,6863750,9875000,17990000,40,33915
+2025-12,update date,09,Ciudad de México,Departamento,Venta,MXN,30,30,4051787,4780000,8855000,30,50599
+2025-12,update date,09,Ciudad de México,Terreno,Venta,MXN,15,15,7475000,15900000,22370000,,
+2025-12,update date,15,Estado de México,Casa,Venta,MXN,30,30,2450000,5175000,7985000,30,19638
+2025-12,update date,15,Estado de México,Terreno,Venta,MXN,23,22,3962500,8065000,21307625,,
+2025-12,update date,17,Morelos,Casa,Venta,MXN,11,11,3345000,5200000,11000000,11,14545
+2025-12,update date,22,Querétaro,Casa,Venta,MXN,11,11,2390000,2600000,2645000,11,17625
+2025-12,update date,23,Quintana Roo,Casa,Venta,MXN,10,10,4936000,6546400,7787500,10,35264
+2025-12,update date,23,Quintana Roo,Departamento,Venta,MXN,48,48,3614944,5029485,8053482,48,55945
+2025-12,update date,23,Quintana Roo,Departamento,Venta,USD,15,15,238500,464000,1394351,15,4412
+2025-12,update date,23,Quintana Roo,Terreno,Venta,MXN,20,20,1812500,3945000,8760000,,
+2025-12,update date,31,Yucatán,Terreno,Venta,MXN,10,10,605625,607500,607500,,
