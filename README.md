@@ -8,6 +8,8 @@ This is an archive of listing records with the status the source gave each one, 
 
 **Full dataset:** the complete file is an archive of 16,697 listing records, each with the status the source gave it, 9,017 of them closed or cancelled; 11,100 are marked not to be shown on the internet (flagged). CSV and Parquet, with README and data dictionary. Full file: see [noctivel.com/en/datos/](https://noctivel.com/en/datos/?utm_source=github&utm_medium=dataset&utm_campaign=mexico-broker-network-d-listings-sample) or write to contacto@noctivel.com
 
+**Buy the full file online:** [https://noctivel.gumroad.com/l/broker-network-red-d](https://noctivel.gumroad.com/l/broker-network-red-d)
+
 ## What is in this dataset
 
 | File | What it is |
